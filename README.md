@@ -3,7 +3,7 @@
 > 破茧燃尽之处，即是黎明。
 
 <p align="center">
-  <img src="public/images/firefly-sp/readme-banner.jpg" width="830" alt="流萤·末光">
+  <img src="public/images/firefly-sp/readme-banner-hq.jpg" width="830" alt="流萤·末光">
 </p>
 
 这里是 **Mizuki-Blog**，一个用 [Astro](https://astro.build) 搭建的、学生自己折腾出来的二次元个人小站。
@@ -192,21 +192,19 @@ MC 是这里最早、也是最厚的一块。
 
 <table>
   <tr>
-    <td width="50%"><img width="100%" src="public/images/albums/firefly/firefly-07.jpg" alt="流萤 官方立绘"></td>
-    <td width="50%"><img width="100%" src="public/images/albums/firefly/firefly-08.jpg" alt="流萤 竖版立绘"></td>
+    <td width="33%"><a href="public/images/albums/firefly/firefly-07.jpg"><img width="100%" src="public/images/albums/firefly/thumb/firefly-07.jpg" alt="流萤 官方横版立绘"></a></td>
+    <td width="33%"><a href="public/images/albums/firefly/firefly-08.jpg"><img width="100%" src="public/images/albums/firefly/thumb/firefly-08.jpg" alt="流萤 官方竖版立绘"></a></td>
+    <td width="33%"><a href="public/images/albums/firefly/firefly-09.jpg"><img width="100%" src="public/images/albums/firefly/thumb/firefly-09.jpg" alt="流萤 官方立绘"></a></td>
   </tr>
   <tr>
-    <td width="50%"><img width="100%" src="public/images/albums/firefly/firefly-09.jpg" alt="流萤 立绘"></td>
-    <td width="50%"><img width="100%" src="public/images/albums/firefly/firefly-12.jpg" alt="流萤 同人插画"></td>
+    <td width="33%"><a href="public/images/albums/firefly/firefly-12.jpg"><img width="100%" src="public/images/albums/firefly/thumb/firefly-12.jpg" alt="流萤 同人插画"></a></td>
+    <td width="33%"><a href="public/images/albums/firefly/firefly-10.jpg"><img width="100%" src="public/images/albums/firefly/thumb/firefly-10.jpg" alt="流萤 烟花"></a></td>
+    <td width="33%"><a href="public/images/albums/firefly/firefly-11.jpg"><img width="100%" src="public/images/albums/firefly/thumb/firefly-11.jpg" alt="流萤 晴空"></a></td>
   </tr>
   <tr>
-    <td width="50%"><img width="100%" src="public/images/albums/firefly/firefly-10.jpg" alt="流萤 烟花"></td>
-    <td width="50%"><img width="100%" src="public/images/albums/firefly/firefly-11.jpg" alt="流萤 晴空"></td>
-  </tr>
-  <tr>
-    <td width="33%"><img width="100%" src="public/images/albums/firefly/firefly-13.jpg" alt="流萤 纸飞机"></td>
-    <td width="33%"><img width="100%" src="public/images/albums/firefly/firefly-14.jpg" alt="流萤 星屑"></td>
-    <td width="33%"><img width="100%" src="public/images/firefly-sp/readme-firefly.jpg" alt="流萤 末光"></td>
+    <td width="33%"><a href="public/images/albums/firefly/firefly-13.jpg"><img width="100%" src="public/images/albums/firefly/thumb/firefly-13.jpg" alt="流萤 纸飞机"></a></td>
+    <td width="33%"><a href="public/images/albums/firefly/firefly-14.jpg"><img width="100%" src="public/images/albums/firefly/thumb/firefly-14.jpg" alt="流萤 星屑"></a></td>
+    <td width="33%"><a href="public/images/firefly-sp/lastlight-portrait.webp"><img width="100%" src="public/images/albums/firefly/thumb/firefly-sp.jpg" alt="流萤·末光"></a></td>
   </tr>
 </table>
 
