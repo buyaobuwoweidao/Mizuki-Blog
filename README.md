@@ -3,7 +3,7 @@
 > 破茧燃尽之处，即是黎明。
 
 <p align="center">
-  <img src="public/images/firefly-sp/lastlight-wide.webp" width="100%" alt="流萤·末光">
+  <img src="public/images/firefly-sp/lastlight-wide.webp" width="830" alt="流萤·末光">
 </p>
 
 这里是 **Mizuki-Blog**，一个用 [Astro](https://astro.build) 搭建的、学生自己折腾出来的二次元个人小站。
