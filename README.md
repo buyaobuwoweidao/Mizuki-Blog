@@ -137,8 +137,8 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="public/assets/covers/mc-hanhua-tutorial.jpg" alt="Minecraft"></td>
-    <td width="50%"><img src="public/assets/covers/utopia-expedition.jpg" alt="Minecraft 整合包"></td>
+    <td width="50%"><img width="100%" src="public/assets/covers/mc-hanhua-tutorial.jpg" alt="Minecraft"></td>
+    <td width="50%"><img width="100%" src="public/assets/covers/utopia-expedition.jpg" alt="Minecraft 整合包"></td>
   </tr>
 </table>
 
@@ -169,16 +169,16 @@ MC 是这里最早、也是最厚的一块。
 
 <table>
   <tr>
-    <td width="50%"><img src="public/assets/covers/gacha-collection.jpg" alt="星穹铁道"></td>
-    <td width="50%"><img src="public/assets/covers/naraka-hutao.jpg" alt="永劫无间"></td>
+    <td width="50%"><img width="100%" src="public/assets/covers/gacha-collection.jpg" alt="星穹铁道"></td>
+    <td width="50%"><img width="100%" src="public/assets/covers/naraka-hutao.jpg" alt="永劫无间"></td>
   </tr>
   <tr>
     <td align="center"><b>崩坏：星穹铁道</b><br>本命流萤，抽卡靠缘分</td>
     <td align="center"><b>永劫无间</b><br>英雄只玩胡桃，皮肤快收全了</td>
   </tr>
   <tr>
-    <td width="50%"><img src="public/assets/covers/king-of-glory.jpg" alt="王者荣耀"></td>
-    <td width="50%"><img src="public/assets/covers/icey-continue.jpg" alt="ICEY"></td>
+    <td width="50%"><img width="100%" src="public/assets/covers/king-of-glory.jpg" alt="王者荣耀"></td>
+    <td width="50%"><img width="100%" src="public/assets/covers/icey-continue.jpg" alt="ICEY"></td>
   </tr>
   <tr>
     <td align="center"><b>王者荣耀</b><br>排位照打，心态早就放平了</td>
@@ -192,21 +192,21 @@ MC 是这里最早、也是最厚的一块。
 
 <table>
   <tr>
-    <td width="50%"><img src="public/images/albums/firefly/firefly-07.jpg" alt="流萤 官方立绘"></td>
-    <td width="50%"><img src="public/images/albums/firefly/firefly-08.jpg" alt="流萤 竖版立绘"></td>
+    <td width="50%"><img width="100%" src="public/images/albums/firefly/firefly-07.jpg" alt="流萤 官方立绘"></td>
+    <td width="50%"><img width="100%" src="public/images/albums/firefly/firefly-08.jpg" alt="流萤 竖版立绘"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="public/images/albums/firefly/firefly-09.jpg" alt="流萤 立绘"></td>
-    <td width="50%"><img src="public/images/albums/firefly/firefly-12.jpg" alt="流萤 同人插画"></td>
+    <td width="50%"><img width="100%" src="public/images/albums/firefly/firefly-09.jpg" alt="流萤 立绘"></td>
+    <td width="50%"><img width="100%" src="public/images/albums/firefly/firefly-12.jpg" alt="流萤 同人插画"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="public/images/albums/firefly/firefly-10.jpg" alt="流萤 烟花"></td>
-    <td width="50%"><img src="public/images/albums/firefly/firefly-11.jpg" alt="流萤 晴空"></td>
+    <td width="50%"><img width="100%" src="public/images/albums/firefly/firefly-10.jpg" alt="流萤 烟花"></td>
+    <td width="50%"><img width="100%" src="public/images/albums/firefly/firefly-11.jpg" alt="流萤 晴空"></td>
   </tr>
   <tr>
-    <td width="33%"><img src="public/images/albums/firefly/firefly-13.jpg" alt="流萤 纸飞机"></td>
-    <td width="33%"><img src="public/images/albums/firefly/firefly-14.jpg" alt="流萤 星屑"></td>
-    <td width="33%"><img src="public/images/firefly-sp/lastlight-portrait.webp" alt="流萤 末光"></td>
+    <td width="33%"><img width="100%" src="public/images/albums/firefly/firefly-13.jpg" alt="流萤 纸飞机"></td>
+    <td width="33%"><img width="100%" src="public/images/albums/firefly/firefly-14.jpg" alt="流萤 星屑"></td>
+    <td width="33%"><img width="100%" src="public/images/firefly-sp/lastlight-portrait.webp" alt="流萤 末光"></td>
   </tr>
 </table>
 
