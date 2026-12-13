@@ -138,7 +138,7 @@
 <table>
   <tr>
     <td width="50%"><img width="100%" src="public/assets/covers/mc-hanhua-tutorial.jpg" alt="Minecraft"></td>
-    <td width="50%"><img width="100%" src="public/assets/covers/utopia-expedition.jpg" alt="Minecraft 整合包"></td>
+    <td width="50%"><img width="100%" src="public/assets/covers/mc-cherry-blossom.jpg" alt="Minecraft 樱花生物群系"></td>
   </tr>
 </table>
 
@@ -156,7 +156,7 @@ MC 是这里最早、也是最厚的一块。
 
 ## 🧟 植物大战僵尸专区
 
-<img src="public/assets/covers/pvz-classic.jpg" width="100%" alt="植物大战僵尸">
+<p align="center"><img src="public/assets/covers/pvz-classic.jpg" width="760" alt="植物大战僵尸"></p>
 
 童年的那台电脑里，草坪是永远打不完的。
 
