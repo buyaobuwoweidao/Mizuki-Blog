@@ -4,7 +4,7 @@ published: 2026-10-19
 description: 王者这个游戏，我从上学玩到毕业，现在还在打——排位照打，娱乐模式也打。跟以前不一样的是，现在心态放平了，输赢都看得开。这篇就聊聊我打王者的这些年。
 tags: [王者荣耀, 游戏, 随笔]
 category: 游戏
-image: /assets/covers/midnight-phone.jpg
+image: /assets/covers/king-of-glory.jpg
 draft: false
 ---
 

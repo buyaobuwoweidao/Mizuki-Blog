@@ -4,7 +4,7 @@ published: 2026-10-20
 description: 上次写了大肥鱼吃 token，这次写写它的新鱼缸——DeepSeek Harness。一个本地客户端，能装插件，能折腾。这篇文章记录我从装好到折腾插件的一路过程。
 tags: [DeepSeek, AI, 技术, 折腾]
 category: 技术
-image: /assets/covers/midnight-phone.jpg
+image: /assets/covers/deepseek-harness.jpg
 draft: false
 ---
 

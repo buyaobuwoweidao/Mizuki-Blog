@@ -4,7 +4,7 @@ published: 2026-10-03
 description: 我在电脑里养了一条蓝色的大肥鱼，它不吃鱼食，只吃 token。写博客它要吃，修 bug 它要吃，半夜找它聊天它吃得最欢。这篇就来算一算，我到底被它吃掉了多少。
 tags: [DeepSeek, AI, 随笔, 吐槽]
 category: 随笔
-image: /assets/covers/midnight-phone.jpg
+image: /assets/covers/deepseek-whale.jpg
 draft: false
 ---
 

@@ -4,7 +4,7 @@ published: 2026-10-17
 description: 我的博客托管在 GitHub Pages，但国内访问它，懂的都懂——时快时慢，图片还时不时加载不出来。这篇记录一下我折腾过的绕路方案，给同样头疼的朋友参考。
 tags: [GitHub, 技术, 折腾, 随笔]
 category: 技术
-image: /assets/covers/rainy-day.jpg
+image: /assets/covers/github-mirror.jpg
 draft: false
 ---
 
