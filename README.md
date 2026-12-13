@@ -186,26 +186,25 @@ MC 是这里最早、也是最厚的一块。
 
 ## 🖼️ 流萤图集
 
-<p align="center">
-  <img src="public/images/albums/firefly/firefly-07.jpg" width="49%" alt="流萤 官方立绘">
-  <img src="public/images/albums/firefly/firefly-08.jpg" width="49%" alt="流萤 竖版立绘">
-</p>
-
-<p align="center">
-  <img src="public/images/albums/firefly/firefly-09.jpg" width="49%" alt="流萤 立绘">
-  <img src="public/images/albums/firefly/firefly-12.jpg" width="49%" alt="流萤 同人插画">
-</p>
-
-<p align="center">
-  <img src="public/images/albums/firefly/firefly-10.jpg" width="49%" alt="流萤 烟花">
-  <img src="public/images/albums/firefly/firefly-11.jpg" width="49%" alt="流萤 晴空">
-</p>
-
-<p align="center">
-  <img src="public/images/albums/firefly/firefly-13.jpg" width="32%" alt="流萤 纸飞机">
-  <img src="public/images/albums/firefly/firefly-14.jpg" width="32%" alt="流萤 星屑">
-  <img src="public/images/firefly-sp/lastlight-portrait.webp" width="32%" alt="流萤 末光">
-</p>
+<table>
+  <tr>
+    <td width="50%"><img src="public/images/albums/firefly/firefly-07.jpg" alt="流萤 官方立绘"></td>
+    <td width="50%"><img src="public/images/albums/firefly/firefly-08.jpg" alt="流萤 竖版立绘"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="public/images/albums/firefly/firefly-09.jpg" alt="流萤 立绘"></td>
+    <td width="50%"><img src="public/images/albums/firefly/firefly-12.jpg" alt="流萤 同人插画"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="public/images/albums/firefly/firefly-10.jpg" alt="流萤 烟花"></td>
+    <td width="50%"><img src="public/images/albums/firefly/firefly-11.jpg" alt="流萤 晴空"></td>
+  </tr>
+  <tr>
+    <td width="33%"><img src="public/images/albums/firefly/firefly-13.jpg" alt="流萤 纸飞机"></td>
+    <td width="33%"><img src="public/images/albums/firefly/firefly-14.jpg" alt="流萤 星屑"></td>
+    <td width="33%"><img src="public/images/firefly-sp/lastlight-portrait.webp" alt="流萤 末光"></td>
+  </tr>
+</table>
 
 <p align="center"><i>更多在图集里，慢慢看。</i></p>
 
