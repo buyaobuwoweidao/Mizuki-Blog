@@ -131,6 +131,60 @@ export const projectsData: Project[] = [
 		tags: ["AI", "DeepSeek", "客户端", "折腾"],
 		showImage: false,
 	},
+	{
+		id: "mc-modpack-collection",
+		title: "Minecraft 整合包体验合集",
+		description:
+			"把玩过的整合包一个个体验过来：乌托邦探险之旅、灾眸途韵、地球 5 奇迹非凡……从资源下载、模组冲突排查到光影调优，一路折腾一路存档。",
+		image: "",
+		category: "other",
+		techStack: ["PCL2", "Minecraft", "Forge / Fabric"],
+		status: "completed",
+		startDate: "2025-03",
+		tags: ["Minecraft", "整合包", "模组"],
+		showImage: false,
+	},
+	{
+		id: "drone-flight-log",
+		title: "无人机飞行与航拍练习",
+		description:
+			"无人机专业出身，练习过基础操控、悬停与航拍取景，也把实名登记、禁飞区、限高等合规常识记在心里。",
+		image: "",
+		category: "other",
+		techStack: ["无人机操控", "航拍构图"],
+		status: "completed",
+		startDate: "2023-09",
+		endDate: "2026-06",
+		tags: ["无人机", "航拍", "专业"],
+		showImage: false,
+	},
+	{
+		id: "pvz-zone",
+		title: "植物大战僵尸专区",
+		description:
+			"站内单独开的 PVZ 专区：版本对比、玩法回顾与怀旧截图，把童年那台电脑里的草坪搬到了博客上。",
+		image: "",
+		category: "web",
+		techStack: ["Astro", "Markdown"],
+		status: "completed",
+		startDate: "2026-10",
+		tags: ["PVZ", "怀旧", "专区"],
+		showImage: false,
+	},
+	{
+		id: "decap-editor",
+		title: "站内文章编辑器（Decap CMS）",
+		description:
+			"给博客接上 Decap CMS，登录后就能在网页里写文章、传封面、改 frontmatter，不用每次开编辑器改文件。",
+		image: "",
+		category: "web",
+		techStack: ["Decap CMS", "GitHub OAuth", "Astro"],
+		status: "completed",
+		startDate: "2026-09",
+		endDate: "2026-10",
+		tags: ["CMS", "编辑器", "博客"],
+		showImage: false,
+	},
 ];
 
 // Get project statistics
