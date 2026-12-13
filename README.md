@@ -3,7 +3,7 @@
 > 破茧燃尽之处，即是黎明。
 
 <p align="center">
-  <img src="public/images/firefly-sp/lastlight-wide.webp" width="830" alt="流萤·末光">
+  <img src="public/images/firefly-sp/readme-banner.jpg" width="830" alt="流萤·末光">
 </p>
 
 这里是 **Mizuki-Blog**，一个用 [Astro](https://astro.build) 搭建的、学生自己折腾出来的二次元个人小站。
@@ -16,7 +16,7 @@
 
 ## 🦋 关于「流萤」
 
-<img align="right" src="public/images/firefly-sp/lastlight-portrait.webp" width="240" alt="流萤">
+<img align="right" src="public/images/firefly-sp/readme-firefly.jpg" width="240" alt="流萤">
 
 「星核猎手成员，身着机械装甲「萨姆」的少女。」
 
@@ -35,7 +35,7 @@
 ## ✨ 流萤 · 末光（SP 形态）
 
 <p align="center">
-  <img src="public/images/firefly-sp/lastlight-main.webp" width="520" alt="流萤·末光 立绘">
+  <img src="public/images/firefly-sp/readme-lastlight.jpg" width="520" alt="流萤·末光 立绘">
 </p>
 
 <p align="center"><i>「破茧燃尽之处，即是黎明。」</i></p>
@@ -206,7 +206,7 @@ MC 是这里最早、也是最厚的一块。
   <tr>
     <td width="33%"><img width="100%" src="public/images/albums/firefly/firefly-13.jpg" alt="流萤 纸飞机"></td>
     <td width="33%"><img width="100%" src="public/images/albums/firefly/firefly-14.jpg" alt="流萤 星屑"></td>
-    <td width="33%"><img width="100%" src="public/images/firefly-sp/lastlight-portrait.webp" alt="流萤 末光"></td>
+    <td width="33%"><img width="100%" src="public/images/firefly-sp/readme-firefly.jpg" alt="流萤 末光"></td>
   </tr>
 </table>
 
