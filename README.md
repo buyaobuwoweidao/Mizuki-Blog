@@ -135,8 +135,12 @@
 
 ## 🎮 我的世界专区
 
-<img src="public/assets/covers/mc-hanhua-tutorial.jpg" width="49%" alt="Minecraft">
-<img src="public/assets/covers/utopia-expedition.jpg" width="49%" alt="Minecraft 整合包">
+<table>
+  <tr>
+    <td width="50%"><img src="public/assets/covers/mc-hanhua-tutorial.jpg" alt="Minecraft"></td>
+    <td width="50%"><img src="public/assets/covers/utopia-expedition.jpg" alt="Minecraft 整合包"></td>
+  </tr>
+</table>
 
 MC 是这里最早、也是最厚的一块。
 
