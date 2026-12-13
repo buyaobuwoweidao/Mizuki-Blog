@@ -56,27 +56,31 @@ const coverBtns = [
 					class="hidden"
 				></div>
 
-				<!-- ===== 全屏标题画面 ===== -->
+				<!-- ===== 全屏标题画面 · 流萤·末光 ===== -->
 				<section
-					class="home-cover relative overflow-hidden flex items-center justify-center w-full"
-					style={`background-image: url("${url("/images/albums/yuimi-lab/cover.webp")}")`}
+					class="home-cover relative overflow-hidden flex items-center w-full"
+					style={`background-image: url("${url("/images/firefly-sp/lastlight-wide.webp")}")`}
 				>
 					<div class="home-cover-veil absolute inset-0"></div>
 
 					<!-- 粒子层（JS 生成） -->
 					<div id="home-particles" class="home-particles absolute inset-0 pointer-events-none overflow-hidden"></div>
 
-					<!-- 中央标题区 -->
-					<div class="relative z-10 text-center px-6 flex flex-col items-center">
+					<!-- 左侧标题区 -->
+					<div class="home-hero relative z-10 flex flex-col items-start text-left">
 						<p class="home-eyebrow select-none">
-							𝓕𝓲𝓻𝓮𝓯𝓵𝔂 · MIZUKI BLOG
+							𝓕𝓲𝓻𝓮𝓯𝓵𝔂 · AFTERGLOW · SP
 						</p>
 						<h1 class="home-title select-none">Firefly</h1>
+						<p class="home-title-cn select-none">流萤 · 末光</p>
 						<p class="home-subtitle">
-							欢迎来到我的二次元小窝 (๑•̀ㅂ•́)و✧
+							破茧燃尽之处，即是黎明。
+						</p>
+						<p class="home-subtitle-sub">
+							欢迎来到我的二次元小窝 (ᐡ •͈ ·̫ •͈ ᐡ)
 						</p>
 						<p class="home-state select-none">
-							FIREFLY / AWAKENING
+							FIREFLY / LAST LIGHT
 						</p>
 
 						<!-- 导航按钮组 -->
@@ -177,51 +181,75 @@ const coverBtns = [
 		margin: 0 !important;
 	}
 
-	/* ===== 封面样式 ===== */
+	/* ===== 封面样式（流萤·末光） ===== */
 	.home-cover {
 		min-height: 100vh;
 		background-size: cover;
-		background-position: center center;
+		background-position: 12% center;
 		background-repeat: no-repeat;
 	}
+	/* 左暗右透：压掉官方图的星级与铭牌，只留人物与月光 */
 	.home-cover-veil {
-		background: linear-gradient(
-			to bottom,
-			rgba(0, 0, 0, 0.6) 0%,
-			rgba(0, 0, 0, 0.32) 30%,
-			rgba(0, 0, 0, 0.4) 60%,
-			rgba(0, 0, 0, 0.75) 100%
-		);
+		background:
+			linear-gradient(
+				90deg,
+				rgba(3, 12, 30, 0.95) 0%,
+				rgba(3, 12, 30, 0.86) 20%,
+				rgba(3, 12, 30, 0.55) 34%,
+				rgba(3, 12, 30, 0.12) 50%,
+				rgba(3, 12, 30, 0.2) 74%,
+				rgba(3, 12, 30, 0.55) 100%
+			),
+			linear-gradient(
+				to bottom,
+				rgba(3, 10, 26, 0.5) 0%,
+				rgba(3, 10, 26, 0.02) 30%,
+				rgba(3, 10, 26, 0.12) 70%,
+				rgba(3, 10, 26, 0.6) 100%
+			);
+	}
+	.home-hero {
+		padding: 0 5vw;
+		max-width: 44rem;
 	}
 	.home-eyebrow {
-		color: rgba(255, 255, 255, 0.75);
+		color: rgba(168, 224, 255, 0.82);
 		font-size: 0.75rem;
 		letter-spacing: 0.35em;
-		margin-bottom: 1.25rem;
+		margin-bottom: 1.1rem;
 	}
 	.home-title {
 		color: #fff;
 		font-family: "Sacramento", "Segoe Script", "Brush Script MT", cursive;
-		font-size: clamp(4rem, 11vw, 8.5rem);
+		font-size: clamp(3.6rem, 9vw, 7rem);
 		font-weight: 400;
-		line-height: 1.15;
+		line-height: 1.1;
 		letter-spacing: 0.02em;
 		text-shadow: 0 4px 30px rgba(0, 0, 0, 0.55);
 		animation: homeTitleGlow 4s ease-in-out infinite;
 	}
+	.home-title-cn {
+		margin-top: 0.35rem;
+		color: #eaf7ff;
+		font-size: clamp(1.05rem, 2.2vw, 1.5rem);
+		font-weight: 300;
+		letter-spacing: 0.45em;
+		text-shadow: 0 2px 18px rgba(96, 190, 255, 0.55);
+	}
 	@keyframes homeTitleGlow {
 		0%,
 		100% {
-			text-shadow: 0 4px 30px rgba(0, 0, 0, 0.55), 0 0 22px rgba(255, 255, 255, 0.25);
+			text-shadow: 0 4px 30px rgba(0, 0, 0, 0.55), 0 0 22px rgba(140, 220, 255, 0.3);
 		}
 		50% {
-			text-shadow: 0 4px 30px rgba(0, 0, 0, 0.55), 0 0 46px rgba(255, 255, 255, 0.6);
+			text-shadow: 0 4px 30px rgba(0, 0, 0, 0.55), 0 0 46px rgba(160, 230, 255, 0.7);
 		}
 	}
 	.home-subtitle {
-		color: rgba(255, 255, 255, 0.92);
+		color: rgba(240, 250, 255, 0.94);
 		font-size: 1rem;
-		margin-top: 1.1rem;
+		margin-top: 1.4rem;
+		letter-spacing: 0.08em;
 		text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
 	}
 	@media (width >= 640px) {
@@ -229,11 +257,17 @@ const coverBtns = [
 			font-size: 1.15rem;
 		}
 	}
+	.home-subtitle-sub {
+		color: rgba(214, 238, 255, 0.62);
+		font-size: 0.85rem;
+		margin-top: 0.55rem;
+		text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+	}
 	.home-state {
-		margin-top: 1.6rem;
+		margin-top: 1.5rem;
 		font-size: 0.72rem;
 		letter-spacing: 0.28em;
-		color: rgba(255, 255, 255, 0.55);
+		color: rgba(150, 214, 255, 0.62);
 		text-transform: uppercase;
 		animation: homeStateBlink 3.4s steps(2) infinite;
 	}
@@ -247,28 +281,30 @@ const coverBtns = [
 		}
 	}
 	.home-btns {
-		margin-top: 2.6rem;
+		margin-top: 2.2rem;
 		display: flex;
 		flex-wrap: wrap;
-		justify-content: center;
-		gap: 0.75rem;
+		justify-content: flex-start;
+		gap: 0.55rem;
 	}
 	.home-btn {
-		padding: 0.65rem 1.25rem;
-		border-radius: 0.75rem;
-		background: rgba(255, 255, 255, 0.1);
+		padding: 0.55rem 0.95rem;
+		border-radius: 0.7rem;
+		background: rgba(180, 226, 255, 0.1);
 		backdrop-filter: blur(6px);
 		-webkit-backdrop-filter: blur(6px);
-		border: 1px solid rgba(255, 255, 255, 0.25);
+		border: 1px solid rgba(170, 224, 255, 0.32);
 		color: #fff;
-		font-size: 0.875rem;
+		font-size: 0.82rem;
 		font-weight: 700;
 		transition: all 0.3s;
 	}
 	.home-btn:hover {
-		background: var(--primary);
-		border-color: var(--primary);
+		background: rgba(92, 192, 255, 0.88);
+		border-color: rgba(190, 236, 255, 0.95);
+		color: #04172b;
 		transform: translateY(-2px);
+		box-shadow: 0 8px 24px rgba(92, 192, 255, 0.35);
 	}
 	.home-btn-key {
 		font-size: 0.65rem;
@@ -297,10 +333,32 @@ const coverBtns = [
 		}
 	}
 
-	/* 移动端兼容 */
+	/* 移动端兼容：竖屏时人物居中，文字压到底部暗区 */
 	@media (width < 640px) {
-		.home-cover {
+		.home-cover.home-cover {
 			min-height: 100vh;
+			background-position: 64% center;
+			align-items: flex-end;
+			padding-bottom: 11vh;
+		}
+		.home-cover .home-cover-veil {
+			background: linear-gradient(
+				to bottom,
+				rgba(3, 12, 30, 0.55) 0%,
+				rgba(3, 12, 30, 0.12) 26%,
+				rgba(3, 12, 30, 0.52) 58%,
+				rgba(3, 12, 30, 0.93) 100%
+			);
+		}
+		.home-hero {
+			padding: 0 7vw;
+			max-width: none;
+		}
+		.home-title {
+			font-size: clamp(3rem, 16vw, 4.6rem);
+		}
+		.home-title-cn {
+			letter-spacing: 0.32em;
 		}
 	}
 </style>
